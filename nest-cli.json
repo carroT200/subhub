@@ -3,8 +3,8 @@
   "collection": "@nestjs/schematics",
   "sourceRoot": "apps/subhub/src",
   "compilerOptions": {
+    "builder": "rspack",
     "deleteOutDir": true,
-    "webpack": true,
     "tsConfigPath": "apps/subhub/tsconfig.app.json"
   },
   "monorepo": true,
